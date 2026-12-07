@@ -1,0 +1,11 @@
+mode,true_model,M_I,M_R,M_H,M_Decay,M_C
+choice_only,M_I,24,1,0,0,0
+choice_only,M_R,17,7,0,0,1
+choice_only,M_H,4,0,15,1,5
+choice_only,M_Decay,2,0,14,4,5
+choice_only,M_C,1,0,3,0,21
+choice_plus_report,M_I,25,0,0,0,0
+choice_plus_report,M_R,0,25,0,0,0
+choice_plus_report,M_H,0,0,25,0,0
+choice_plus_report,M_Decay,0,0,0,25,0
+choice_plus_report,M_C,1,0,0,0,24
